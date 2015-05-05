@@ -1,0 +1,2 @@
+- Windows 7 driver is available from http://lib.roland.co.jp/support/en/downloads/res/62483102/umone_wind_v101.zip.
+- Other drivers (for Mac OS X, Windows XP/8/8.1) are available from http://roland.com/support/article/?q=downloads&p=UM-ONE
